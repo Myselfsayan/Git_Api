@@ -1,0 +1,88 @@
+/* General body styling */
+body {
+    background-color: #1e1e2f;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* Title */
+h1 {
+    margin-bottom: 20px;
+    color: #00adb5;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Input styling */
+#input {
+    padding: 10px 15px;
+    width: 250px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    margin-right: 10px;
+    background: #2e2e3f;
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+#input:focus {
+    background: #39394d;
+    box-shadow: 0 0 5px #00adb5;
+}
+
+/* Button styling */
+#submit {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #00adb5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 40px;
+}
+
+#submit:hover {
+    background-color: #06c5cf;
+    transform: scale(1.05);
+}
+
+/* Default paragraph */
+.default {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* User dashboard */
+.users_dash {
+    margin-top: 25px;
+    padding: 20px;
+    background: #2e2e3f;
+    border-radius: 12px;
+    width: 320px;
+    min-height: 150px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+/* Profile image inside dashboard */
+.users_dash img {
+    border-radius: 50%;
+    margin-bottom: 10px;
+    border: 3px solid #00adb5;
+}
+
+/* Name and stats */
+.users_dash strong {
+    color: #00adb5;
+}
